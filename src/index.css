@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opcional: um pouquinho de suavidade */
+:root { color-scheme: light; }
